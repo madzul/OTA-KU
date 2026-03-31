@@ -14,6 +14,6 @@ COPY . .
 
 RUN npm run build
 
-EXPOSE 3000
+EXPOSE 5173
 
-CMD [ "serve", "-s", "dist" ]
+CMD [ "serve", "-s", "-l", "5173", "dist" ]
